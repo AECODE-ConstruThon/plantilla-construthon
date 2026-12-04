@@ -1,3 +1,5 @@
+<p align="center"><img src="https://raw.githubusercontent.com/AECODE-ConstruThon/correo-assets/main/encabezado-construthon.jpg" alt="ConstruThon: un edificio dibujado con letras y símbolos de código" width="100%"></p>
+
 # Nombre de tu proyecto
 
 > **ConstruThon 2026** · Equipo **CT-___** · _Nombre del equipo_
